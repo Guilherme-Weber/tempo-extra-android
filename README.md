@@ -17,6 +17,12 @@ Desenvolvido como trabalho acadêmico para o Projeto Integrador V do curso de Si
 > [!NOTE]
 > Os dados são armazenados localmente no dispositivo em três bancos SQLite (`user`, `coordenador` e `pedido`), sem servidor remoto. O APK publicado na release é assinado com a chave de debug para facilitar a instalação em demonstrações.
 
+## Telas do aplicativo
+
+| Login | Home (aluno) | Solicitação de pedido | Painel do coordenador |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/01-login.png" alt="Tela de login do TempoExtra" width="180" /> | <img src="docs/screenshots/02-home-aluno.png" alt="Tela inicial do aluno no TempoExtra" width="180" /> | <img src="docs/screenshots/03-solicitacao-pedido.png" alt="Tela de solicitação de requerimento no TempoExtra" width="180" /> | <img src="docs/screenshots/04-home-coordenador.png" alt="Lista de pedidos recebidos pelo coordenador no TempoExtra" width="180" /> |
+
 ## Perfis e funcionalidades
 
 | Perfil | Autenticação | Capacidades implementadas |
@@ -102,6 +108,7 @@ tempo-extra-android/
 │       ├── res/                                11 layouts XML, drawables, temas e strings
 │       └── AndroidManifest.xml
 ├── docs/
+│   ├── screenshots/                            4 capturas reais das telas do aplicativo Android
 │   ├── arquitetura.md                          Navegação de telas, perfis e análise técnica
 │   ├── documentacao-projeto-integrador.docx    Documentação acadêmica original (UNIFACEAR, 2022)
 │   ├── modelo-de-dados.md                      Esquema Room/SQLite e operações dos DAOs
